@@ -1,0 +1,7 @@
+data/*.csv
+__pycache__/
+.pytest_cache/
+.streamlit/
+.venv/
+.env
+*.pyc
